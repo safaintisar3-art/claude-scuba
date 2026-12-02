@@ -5,3 +5,7 @@ __pycache__/
 .pytest_cache/
 trades.jsonl
 STOP
+
+# long-form video renders (too large for git; rebuild with long/*/build.sh)
+long/*/build/
+long/*/*.mp4
