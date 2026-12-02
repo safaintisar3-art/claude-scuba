@@ -1,0 +1,44 @@
+AN UNKNOWN NUMBER JOINED OUR GROUP CHAT AT 3 AM...
+Format: Text-message story (phone chat UI, narrated)
+Length: 39.4 s
+
+
+[HOOK]
+01. [  0.1s] Narrator: Never text back an unknown number at 3 AM.
+
+[TENSION]
+02. [  3.0s] Narrator: Last night, one joined our group chat.
+03. [  5.7s] Unknown Number: hello.   (voice effect: phone)
+04. [  6.8s] Unknown Number: I am in the house.   (voice effect: phone)
+05. [  8.2s] Maya: Jordan, this is not funny.
+06. [  9.8s] Jordan: It's not me!!
+07. [ 10.9s] Narrator: Then my phone buzzed again.
+08. [ 12.5s] Unknown Number: I am coming up the stairs.   (voice effect: phone)
+09. [ 14.3s] Narrator: And I heard it. Footsteps. Slow ones.
+10. [ 18.3s] Unknown Number: I am outside your door.   (voice effect: phone)
+
+[SCARY]
+11. [ 20.2s] Narrator: Then my door creaked open...
+
+[TWIST]
+12. [ 24.1s] Narrator: It was Grandma.
+13. [ 25.2s] Narrator: Video calling me. From two feet away.
+14. [ 28.1s] Grandma: I learned texting!
+15. [ 29.3s] Grandma: Also, we are out of milk.
+16. [ 31.3s] Narrator: She's been in the chat ever since. She answers everything with a thumbs up.
+
+[QUESTION]
+17. [ 35.6s] Narrator: Who in your family texts like Grandma? Tell me in the comments!
+
+
+RECORD YOUR OWN VOICEOVER (optional)
+------------------------------------
+Option A: record one file per numbered line above and save them as
+  shorts/group-chat-3am/voiceover/01.wav, 02.wav, ...  (mp3/m4a also work).
+  Any line you skip keeps the computer voice.
+Option B: record the whole script in one take, pausing about one second
+  between numbered lines, and save it as shorts/group-chat-3am/voiceover.wav (or .m4a/.mp3).
+Then run:  python3 shorts/group-chat-3am/build.py
+The video's timing, captions and sound effects follow your recording.
+Voice effects listed above are applied automatically.
+To go back to the computer voice:  python3 shorts/group-chat-3am/build.py --piper

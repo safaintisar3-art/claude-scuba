@@ -6,3 +6,4 @@ __pycache__/
 trades.jsonl
 STOP
 tools/piper-voices/
+shorts/*/build/

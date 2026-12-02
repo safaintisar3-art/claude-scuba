@@ -1,0 +1,40 @@
+I PUT A CAMERA IN THE ATTIC TO CATCH WHAT WALKS UP THERE AT 2 AM
+Format: Night-vision security-cam footage (CCTV HUD, handheld phone cam, colour reveal)
+Length: 33.8 s
+
+
+[HOOK]
+01. [  0.1s] Narrator: Something lives in our attic.
+
+[TENSION]
+02. [  1.9s] Narrator: Every night at 2 AM... footsteps.
+03. [  4.1s] Narrator: Thump. Drag. Thump. Drag.
+04. [  6.3s] Narrator: So I set up a camera.
+05. [  7.9s] Narrator: Night one: a shadow.
+06. [ 10.0s] Narrator: Night two: eyes. Glowing ones.
+
+[SCARY]
+07. [ 13.3s] Narrator: Night three, I climbed up there myself.
+08. [ 15.5s] Narrator: My flashlight found something big... and furry...
+
+[TWIST]
+09. [ 19.3s] Narrator: It was Mittens. Our cat.
+10. [ 21.0s] Narrator: Running a shop. Selling every sock we've ever lost.
+11. [ 24.1s] Narrator: Her customers? Every cat in the neighborhood.
+12. [ 26.7s] Narrator: She takes payment in bottle caps. Business is booming.
+
+[QUESTION]
+13. [ 30.4s] Narrator: Where do your missing socks go? Wrong answers only!
+
+
+RECORD YOUR OWN VOICEOVER (optional)
+------------------------------------
+Option A: record one file per numbered line above and save them as
+  shorts/attic-footsteps/voiceover/01.wav, 02.wav, ...  (mp3/m4a also work).
+  Any line you skip keeps the computer voice.
+Option B: record the whole script in one take, pausing about one second
+  between numbered lines, and save it as shorts/attic-footsteps/voiceover.wav (or .m4a/.mp3).
+Then run:  python3 shorts/attic-footsteps/build.py
+The video's timing, captions and sound effects follow your recording.
+Voice effects listed above are applied automatically.
+To go back to the computer voice:  python3 shorts/attic-footsteps/build.py --piper
