@@ -1,0 +1,40 @@
+POV: YOUR REFLECTION STOPS COPYING YOU AT MIDNIGHT
+Format: Narrated POV (first-person camera, second-person narration)
+Length: 37.2 s
+
+
+[HOOK]
+01. [  0.1s] Narrator: Your reflection just blinked. You didn't.
+
+[TENSION]
+02. [  2.5s] Narrator: It's midnight. You're brushing your teeth, with music playing on your phone.
+03. [  6.2s] Narrator: You wave. It waves back... half a second late.
+04. [  8.8s] Narrator: You step left. It steps left... slowly.
+05. [ 11.6s] Narrator: You stop. It doesn't.
+06. [ 13.3s] Narrator: It leans closer to the glass.
+
+[SCARY]
+07. [ 15.2s] Narrator: The lights flicker... and it whispers...
+08. [ 17.2s] Reflection: Please. Change. The song.   (voice effect: deep)
+
+[TWIST]
+09. [ 20.0s] Narrator: For fourteen years, it has copied every dance move you've ever done.
+10. [ 23.6s] Narrator: The floss. The robot. That thing you did at the wedding.
+11. [ 26.7s] Reflection: I can't do it anymore.   (voice effect: deep)
+12. [ 28.9s] Narrator: So now it picks the music. And honestly? It dances way better than you.
+
+[QUESTION]
+13. [ 33.0s] Narrator: What song would your reflection refuse to dance to? Comment below!
+
+
+RECORD YOUR OWN VOICEOVER (optional)
+------------------------------------
+Option A: record one file per numbered line above and save them as
+  shorts/mirror-lag/voiceover/01.wav, 02.wav, ...  (mp3/m4a also work).
+  Any line you skip keeps the computer voice.
+Option B: record the whole script in one take, pausing about one second
+  between numbered lines, and save it as shorts/mirror-lag/voiceover.wav (or .m4a/.mp3).
+Then run:  python3 shorts/mirror-lag/build.py
+The video's timing, captions and sound effects follow your recording.
+Voice effects listed above are applied automatically.
+To go back to the computer voice:  python3 shorts/mirror-lag/build.py --piper

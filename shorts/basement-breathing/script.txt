@@ -1,0 +1,41 @@
+SOMETHING IN OUR BASEMENT BREATHES EVERY NIGHT AT MIDNIGHT
+Format: Illustrated storybook scenes (painted scenes, slow camera moves, page captions)
+Length: 38.7 s
+
+
+[HOOK]
+01. [  0.1s] Narrator: My basement breathes.
+
+[TENSION]
+02. [  1.4s] Narrator: Every night, at exactly midnight.
+03. [  3.4s] Narrator: In... and out. In... and out.
+04. [  5.3s] Narrator: Nobody's allowed down there. Dad keeps it locked.
+05. [  8.3s] Narrator: But last night, the breathing got faster.
+06. [ 10.7s] Narrator: And louder. And closer to the door.
+
+[SCARY]
+07. [ 13.2s] Narrator: So I grabbed a flashlight... and turned the key.
+08. [ 16.2s] Narrator: Something down there was running. Right at me.
+
+[TWIST]
+09. [ 19.0s] Treadmill: Workout complete! Great job, buddy!   (voice effect: robot)
+10. [ 21.8s] Narrator: It was Dad's old treadmill.
+11. [ 23.6s] Narrator: It has a run-with-a-buddy mode. The buddy... breathes.
+12. [ 26.6s] Narrator: Dad turned it on in 2019, locked the door... and forgot.
+13. [ 30.7s] Narrator: It has run four thousand miles. It's in better shape than all of us.
+
+[QUESTION]
+14. [ 34.8s] Narrator: What's the weirdest sound in your house at night? Tell me below!
+
+
+RECORD YOUR OWN VOICEOVER (optional)
+------------------------------------
+Option A: record one file per numbered line above and save them as
+  shorts/basement-breathing/voiceover/01.wav, 02.wav, ...  (mp3/m4a also work).
+  Any line you skip keeps the computer voice.
+Option B: record the whole script in one take, pausing about one second
+  between numbered lines, and save it as shorts/basement-breathing/voiceover.wav (or .m4a/.mp3).
+Then run:  python3 shorts/basement-breathing/build.py
+The video's timing, captions and sound effects follow your recording.
+Voice effects listed above are applied automatically.
+To go back to the computer voice:  python3 shorts/basement-breathing/build.py --piper

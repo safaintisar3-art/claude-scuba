@@ -1,0 +1,40 @@
+OUR SUBSTITUTE TEACHER HAS NO REFLECTION...
+Format: Notebook doodles (ballpoint drawings that draw themselves, page flips)
+Length: 38.0 s
+
+
+[HOOK]
+01. [  0.1s] Narrator: Our substitute teacher has no reflection.
+
+[TENSION]
+02. [  2.6s] Narrator: I saw it in the classroom window. Everyone else showed up. He didn't.
+03. [  6.6s] Narrator: He never blinks. He wears a cape... and calls it a blazer.
+04. [ 10.3s] Narrator: He knew all our names before roll call.
+05. [ 12.6s] Narrator: Then he closed the blinds. All of them.
+
+[SCARY]
+06. [ 15.1s] Narrator: He smiled... and I saw the fangs.
+07. [ 17.4s] Narrator: He leaned over my desk and whispered...
+08. [ 19.4s] Substitute: I have one rule.   (voice effect: deep)
+09. [ 21.2s] Substitute: Do not tell the other classes...   (voice effect: deep)
+
+[TWIST]
+10. [ 23.8s] Substitute: that there is a pop quiz on Friday.   (voice effect: deep)
+11. [ 26.6s] Narrator: So yeah. He's a vampire.
+12. [ 28.5s] Narrator: But he's the best teacher we've ever had. He grades everything overnight. Literally.
+
+[QUESTION]
+13. [ 33.2s] Narrator: Would you rather have a vampire teacher, or a werewolf gym coach? Comment!
+
+
+RECORD YOUR OWN VOICEOVER (optional)
+------------------------------------
+Option A: record one file per numbered line above and save them as
+  shorts/substitute-teacher/voiceover/01.wav, 02.wav, ...  (mp3/m4a also work).
+  Any line you skip keeps the computer voice.
+Option B: record the whole script in one take, pausing about one second
+  between numbered lines, and save it as shorts/substitute-teacher/voiceover.wav (or .m4a/.mp3).
+Then run:  python3 shorts/substitute-teacher/build.py
+The video's timing, captions and sound effects follow your recording.
+Voice effects listed above are applied automatically.
+To go back to the computer voice:  python3 shorts/substitute-teacher/build.py --piper
